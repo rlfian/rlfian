@@ -12,12 +12,7 @@
 
 <div align="center">
 
-<a href="https://github.com/rlfian/qaluna-islamic-education-management"><img src="assets/project-qaluna.svg" width="410" alt="QALUNA: offline-first app to manage Quran schools, built with Flutter"></a>
-<a href="https://github.com/rlfian/d5rent-sewa-kendaraan"><img src="assets/project-drivefive.svg" width="410" alt="DriveFive: vehicle rental site, built with React and Express"></a>
-<a href="https://github.com/rlfian/Siwaris"><img src="assets/project-siwaris.svg" width="410" alt="Si-Waris: Islamic inheritance calculator, built with JavaScript"></a>
-<a href="https://github.com/rlfian/denah-hidup"><img src="assets/project-denah-hidup.svg" width="410" alt="Denah Hidup: estimates which room a phone is in from Wi-Fi signal"></a>
-<a href="https://github.com/rlfian/pranala-tani"><img src="assets/project-pranala-tani.svg" width="410" alt="Pranala Tani: farm weather alerts with explainable risk scores"></a>
-<a href="https://github.com/rlfian/Facerecognation"><img src="assets/project-face-attendance.svg" width="410" alt="Face Attendance: real-time attendance by face matching"></a>
+<a href="https://github.com/rlfian/qaluna-islamic-education-management"><img src="assets/project-qaluna.svg" width="390" alt="QALUNA: offline-first app to manage Quran schools, built with Flutter"></a> <a href="https://github.com/rlfian/d5rent-sewa-kendaraan"><img src="assets/project-drivefive.svg" width="390" alt="DriveFive: vehicle rental site, built with React and Express"></a> <a href="https://github.com/rlfian/Siwaris"><img src="assets/project-siwaris.svg" width="390" alt="Si-Waris: Islamic inheritance calculator, built with JavaScript"></a> <a href="https://github.com/rlfian/denah-hidup"><img src="assets/project-denah-hidup.svg" width="390" alt="Denah Hidup: estimates which room a phone is in from Wi-Fi signal"></a> <a href="https://github.com/rlfian/pranala-tani"><img src="assets/project-pranala-tani.svg" width="390" alt="Pranala Tani: farm weather alerts with explainable risk scores"></a> <a href="https://github.com/rlfian/Facerecognation"><img src="assets/project-face-attendance.svg" width="390" alt="Face Attendance: real-time attendance by face matching"></a>
 
 </div>
 
